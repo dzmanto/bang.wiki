@@ -55,7 +55,7 @@ You may as well change settings for Bang Wallpaper Plus by editing a configurati
 <li>Close the file bang.ini. </li>
 </ol>
 
-Bang Wallpaper Plus is also available on codeplex.
+Bang Wallpaper Plus is also available on [codeplex](http://bang.codeplex.com/).
 </BODY>
 </HTML>
 
