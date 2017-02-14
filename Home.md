@@ -53,6 +53,7 @@ You may as well change settings for Bang Wallpaper Plus by editing a configurati
 <li>If you look for an alternate image source, the entry in the line source=bing will have to change to source=heise. Note that heise as an image source is considered experimental. </li>
 <li>Save your changes.</li>
 <li>Close the file bang.ini. </li>
+<li>Your changes will take effect the next time you run Bang Wallpaper Plus. </li>
 </ol>
 
 Bang Wallpaper Plus is also available on [codeplex](http://bang.codeplex.com/).
